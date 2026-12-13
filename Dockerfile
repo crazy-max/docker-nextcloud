@@ -1,9 +1,9 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=custom.nextcloud depName=nextcloud-releases/server
-ARG NEXTCLOUD_VERSION=35.0.2
-ARG NEXTCLOUD_SHA256=dfc7955eaec5621de90e031d10f76006173b3f3e31d5d6e174821d1da14f162d
-ARG NEXTCLOUD_ASC_SHA256=85635385653baeb82bfc1628bd8de4fb941e0f1bcecbadfa699ba894cad308db
+ARG NEXTCLOUD_VERSION=35.0.4
+ARG NEXTCLOUD_SHA256=512ba61a58aa033d42c1fe672637c26c3826b78684e18260f1447a55d3d1d5ec
+ARG NEXTCLOUD_ASC_SHA256=7be1057a8ab3805729799411c1a8059aa518ab32e778ead77a3301f7996f9a6d
 # renovate: datasource=docker depName=alpine versioning=docker
 ARG ALPINE_VERSION=3.24
 
