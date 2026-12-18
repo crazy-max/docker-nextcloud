@@ -5,7 +5,7 @@ ARG NEXTCLOUD_VERSION=35.0.2
 ARG NEXTCLOUD_SHA256=dfc7955eaec5621de90e031d10f76006173b3f3e31d5d6e174821d1da14f162d
 ARG NEXTCLOUD_ASC_SHA256=85635385653baeb82bfc1628bd8de4fb941e0f1bcecbadfa699ba894cad308db
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 
 FROM tianon/gosu:latest AS gosu
 
